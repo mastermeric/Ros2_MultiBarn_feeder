@@ -120,3 +120,16 @@ robot_ws/
 cd ~/robot_ws
 PYTHONPATH=src/robot_sim_demo python3 -m unittest discover -s tests -v
 ```
+
+
+
+## Sİmulation Tools 
+
+- Simulation tools RViz and Gazebo must be available beforehand starting the system.
+
+<img width="1559" height="1255" alt="Rviz" src="https://github.com/user-attachments/assets/ef5f9804-8965-49b6-a17c-886523d08ced" />
+
+
+
+<img width="1557" height="1249" alt="gazebo_install" src="https://github.com/user-attachments/assets/a9a394c4-3fb8-42fb-a36f-efb7e138c981" />
+
