@@ -1,6 +1,6 @@
 # ROS2 based MultiBarn long range feeder Robot (Simulation Only)
 
-A small workspace for **ROS 2 Jazzy**, Python (`rclpy`), **DDS Pub/Sub**, **RViz 2**, and **Gazebo Harmonic** on **Ubuntu 24.04 / WSL 2**. It uses dummy sensor data and a toy differential-drive robot to explore message contracts and basic ON/OFF track commands. **No Jetson, hardware GPIO, real Unitree L2, physical GNSS, Flutter, or live motor control.**
+A simulation workspace for **ROS 2 Jazzy**, Python (`rclpy`), **DDS Pub/Sub**, **RViz 2**, and **Gazebo Harmonic** on **Ubuntu 24.04 / WSL 2**. It uses dummy sensor data and a toy differential-drive robot to explore message contracts and basic ON/OFF track commands. **No Jetson, hardware GPIO, real Unitree L2, physical GNSS, Flutter, or live motor control.**
 
 ## Communication model
 
