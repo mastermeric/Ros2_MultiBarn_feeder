@@ -9,11 +9,11 @@ A simulation workspace for **ROS 2 Jazzy**, Python (`rclpy`), **DDS Pub/Sub**, *
 Python status publisher -- ROS 2 / DDS topic --> Python status subscriber
                             /demo/status [std_msgs/String]
 
-Fake sensors OR Gazebo -- ROS 2 topics --> RViz
+Virtual sensors OR Gazebo -- ROS 2 topics --> RViz
                      /scan  [sensor_msgs/LaserScan]
                      /odom  [nav_msgs/Odometry]
                      /imu   [sensor_msgs/Imu]
-                     /fix   [sensor_msgs/NavSatFix]  (fake mode only)
+                     /fix   [sensor_msgs/NavSatFix]  (Virtual mode only)
 
 /cmd_vel [geometry_msgs/Twist] -> Python track_adapter
                              -> /tracks/onoff [UInt8MultiArray: left,right]
@@ -49,7 +49,7 @@ ros2 run robot_sim_demo status_sub
 
 Inspect the topic: `ros2 topic info /demo/status -v`.
 
-## 2 — Fake sensors + RViz (two terminals)
+## 2 — Virtual sensors + RViz (two terminals)
 
 ```bash
 ros2 launch robot_sim_demo fake.launch.py
@@ -64,7 +64,7 @@ ros2 topic pub --rate 10 /cmd_vel geometry_msgs/msg/Twist \
 # Ctrl+C to stop; /tracks/onoff will return to 0,0 after 0.5 s
 ```
 
-Or pause fake movement using a ROS 2 **Service**:
+Or pause virtual movement using a ROS 2 **Service**:
 
 ```bash
 ros2 service call /demo/set_motion std_srvs/srv/SetBool '{data: false}'
@@ -72,7 +72,7 @@ ros2 service call /demo/set_motion std_srvs/srv/SetBool '{data: false}'
 
 ## 3 — Gazebo + RViz (two terminals)
 
-**Stop `fake.launch.py` first.** The fake node and Gazebo must not publish `/scan` and `/odom` simultaneously.
+**Stop `fake.launch.py` first.** The virtual (fake) node and Gazebo must not publish `/scan` and `/odom` simultaneously.
 
 ```bash
 ros2 launch robot_sim_demo gazebo.launch.py
